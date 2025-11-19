@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Ciencias Naturales</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Curso de Ciencias Naturales</h1>
+        <nav>
+            <ul>
+                <li><a href="#" class="nav-link" data-seccion="inicio">Inicio</a></li>
+                <li><a href="#" class="nav-link" data-seccion="unidad1">Unidad 1</a></li>
+                <li><a href="#" class="nav-link" data-seccion="unidad2">Unidad 2</a></li>
+                <li><a href="#" class="nav-link" data-seccion="unidad3">Unidad 3</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- INICIO -->
+        <section id="inicio" class="activo">
+            <h2>Bienvenida</h2>
+            <p>Bienvenido al curso de <strong>Ciencias Naturales</strong>.  
+            En este espacio aprenderemos juntos sobre los animales, las plantas, el agua, el cuerpo humano y todo lo increíble que nos rodea en la naturaleza.
+            ¡Prepárate para descubrir, explorar y divertirte mientras aprendemos!</p>
+            <img src="cienciasnaturales.jpg" alt="Ciencias Naturales" width="400">
+        </section>
+
+        <!-- UNIDAD 1 -->
+        <section id="unidad1" class="oculto">
+            <h2>Unidad 1: Los Animales</h2>
+            <p>En esta unidad conocerás los tipos de animales, sus características y cómo se relacionan con su entorno.</p>
+            <video controls width="400">
+                <source src="animales.mp4" type="video/mp4">
+                Tu navegador no soporta el video.
+            </video>
+            <button class="boton-actividad" data-unidad="1">Actividad Unidad 1</button>
+        </section>
+
+        <!-- UNIDAD 2 -->
+        <section id="unidad2" class="oculto">
+            <h2>Unidad 2: Las Plantas</h2>
+            <p>Aprenderás cómo son las plantas, sus partes, cómo se alimentan y por qué son esenciales para la vida.</p>
+            <video controls width="400">
+                <source src="plantas.mp4" type="video/mp4">
+                Tu navegador no soporta el video.
+            </video>
+            <button class="boton-actividad" data-unidad="2">Actividad Unidad 2</button>
+        </section>
+
+        <!-- UNIDAD 3 -->
+        <section id="unidad3" class="oculto">
+            <h2>Unidad 3: El Agua y su Importancia</h2>
+            <p>Explora el ciclo del agua, sus estados, su importancia para los seres vivos y cómo podemos cuidarla.</p>
+            <img src="agua.jpg" alt="Ciclo del Agua" width="400">
+            <button class="boton-actividad" data-unidad="3">Actividad Unidad 3</button>
+        </section>
+    </main>
+
+    <!-- SECCIÓN DE ACTIVIDAD -->
+    <div id="actividad" class="oculto">
+        <h3>Actividad Interactiva</h3>
+        <p id="pregunta"></p>
+        <div id="opciones"></div>
+        <button id="cerrar">Cerrar actividad</button>
+    </div>
+
+    <footer>
+        <p>© 2025 - Curso de Ciencias Naturales | Primaria</p>
+    </footer>
+
+    <script src="funciones.js"></script>
+</body>
+</html
